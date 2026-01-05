@@ -1,27 +1,36 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Amarante&family=Comic+Relief:wght@400;700&family=Trade+Winds&display=swap');
-        
-font-family: "Comic Relief", system-ui;
+
 
 .logo{
-    display:inline-block;
-    flex:40%;
-    margin-left:5%;
+    display:flex;
+    padding: 10px;
+    padding-left: 60px;
     /*border: 1px solid rgb(255, 208, 0); */
-    
+}
 
+.navbar{
+    position:fixed;
+    display:flex;
+    flex-flow: row wrap;
+    background-color: white;
+    width:100%;
 }
 
 .menu{
-    border: 1px solid orangered; */
-    text-align: right;
-    padding:20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow:row;
+    flex-grow: 3;
+    /*border: 1px solid orangered; */
 }
 
 .logo h1{
-    font-family: "Amarante", serif;
-    color:black
-    font-size: 34px;
+    display:flex;
+    font-family:"Amarante", serif;
+    color:black;
+    font-size:34px;
 }
 
 .menu a{
@@ -56,7 +65,13 @@ font-family: "Comic Relief", system-ui;
     justify-content: center;
     align-items: center;
     background:white;
+    padding-top: 100px;
 }
+
+p,h3{
+    font-family: "Comic Relief", system-ui;
+}
+
 
 .headline{
     margin-left: 5%;
@@ -68,13 +83,13 @@ font-family: "Comic Relief", system-ui;
     font-weight: 900;
     font-size: 20px;
     font-family: "Trade Winds", system-ui;
-    color:rgb(226, 136, 1);
+    color:rgb(139, 0, 139);
     padding:0;
     margin: 0;
 }
 
 .headline p{
-    color: gray;
+    color: rgb(65, 58, 58);
     text-align: left;
 }
 
@@ -83,63 +98,120 @@ font-family: "Comic Relief", system-ui;
     background: rgb(139, 0, 139);
     padding: 20px;
     color:white;
+    font-family: "Comic Relief", system-ui;
     text-transform: uppercase;
     border-radius: 5px;
     text-decoration: none;
 }
 
 .contact_btn:hover{
-    background: rgb(49, 71, 33);
+    background: rgb(1, 144, 226);
 }
 
 .img_headline{
-    margin-right: 10%;
-    margin-top: 5%;
-    flex:40%;
-    /* border: 1px solid deeppink; */
+    display: flex;
+    width: 700px;
+    height: 450px;
+   /* border: 1px solid deeppink; */
     text-align: center;
 }
 
 section{
-    display: inline-block;
+    padding-top: 40px;
     margin-top:80px;
-    border: 1px solid black;
-    margin-left:5%;
-    margin-right: 5%;
-    padding:5%;
+    /* border: 1px solid black; */
     text-align:center;
-    width:90%;
+    padding:20px;
 }
 
 section h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
     width:100%;
     font-size:50px;
     margin:0;
     font-family:"Amarante", serif;
+    text-align: center;
     font-weight: bold;
     color: rgb(139, 0, 139);
 }
 
 .servicos{
-    display: inline-block;
-    margin-top:5%;
-
-
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:20px;
 }
 
 .card{
-    display:inline-block;
     width:30%;
-    padding:20px;
+    padding:10px;
     margin:1%;
     border: 1px solid black;
+    border-radius: 10px;
+    cursor:pointer;
+}
 
+.texto_oculto{
+    display:none;
 }
 
 .img_logo{
     display:flex;
+    justify-content: center;
     width:100px;
     height: 100px;
     color: rgb(35, 92, 35);
-
 }
+
+.card:hover{
+    background: rgb(139, 0, 139);
+    color:white;
+    padding:65px;
+}
+
+.card:hover img{
+    display: none;
+}
+
+.card:hover .card_text{
+    display:none;
+}
+
+.card:hover .texto_oculto{
+    display: block;
+}
+
+body{
+    margin:0;
+    padding: 0;
+}
+
+footer{
+    margin-top:100px;
+    height:400px;
+    background-image:linear-gradient(180deg,rgb(1, 144, 226),rgb(139, 0, 139));
+    text-align:center;
+    border-top: 10px rgb(255, 143, 109);
+}
+
+.logo_rodape{
+    padding:100px;
+}
+
+.agencia{
+    font-family:"Amarante", serif;
+    color:rgb(255, 255, 255);
+    font-size:34px;
+}
+
+.whats{
+    position:fixed;
+    bottom: 5px;
+    right:5px;
+    
+}
+
+
