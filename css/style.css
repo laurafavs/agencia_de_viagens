@@ -1,0 +1,145 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Amarante&family=Comic+Relief:wght@400;700&family=Trade+Winds&display=swap');
+        
+font-family: "Comic Relief", system-ui;
+
+.logo{
+    display:inline-block;
+    flex:40%;
+    margin-left:5%;
+    /*border: 1px solid rgb(255, 208, 0); */
+    
+
+}
+
+.menu{
+    border: 1px solid orangered; */
+    text-align: right;
+    padding:20px;
+}
+
+.logo h1{
+    font-family: "Amarante", serif;
+    color:black
+    font-size: 34px;
+}
+
+.menu a{
+  color:black;
+  text-decoration: none;
+  font-size: 20px;
+  font-family: "Comic Relief", system-ui;
+  padding: 20px 16px;
+}
+
+.menu a:hover{
+    color:rgb(172, 37, 172);
+    border-top: solid 4px rgb(172, 37, 172);
+}
+
+#fale_conosco{
+    color:rgb(255, 255, 255);
+    background: rgb(1, 144, 226);
+    padding: 10px 25px;
+    border-radius: 5px;
+    margin-right: 10%;
+    margin-left: 5%;
+}
+
+#fale_conosco:hover{
+    background: rgb(139, 0, 139);
+}
+
+.header{
+    display:flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    background:white;
+}
+
+.headline{
+    margin-left: 5%;
+    flex:40%;
+    /* border: 1px solid black; */
+}
+
+.headline h2{
+    font-weight: 900;
+    font-size: 20px;
+    font-family: "Trade Winds", system-ui;
+    color:rgb(226, 136, 1);
+    padding:0;
+    margin: 0;
+}
+
+.headline p{
+    color: gray;
+    text-align: left;
+}
+
+.contact_btn{
+    display:inline-block;
+    background: rgb(139, 0, 139);
+    padding: 20px;
+    color:white;
+    text-transform: uppercase;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.contact_btn:hover{
+    background: rgb(49, 71, 33);
+}
+
+.img_headline{
+    margin-right: 10%;
+    margin-top: 5%;
+    flex:40%;
+    /* border: 1px solid deeppink; */
+    text-align: center;
+}
+
+section{
+    display: inline-block;
+    margin-top:80px;
+    border: 1px solid black;
+    margin-left:5%;
+    margin-right: 5%;
+    padding:5%;
+    text-align:center;
+    width:90%;
+}
+
+section h2{
+    width:100%;
+    font-size:50px;
+    margin:0;
+    font-family:"Amarante", serif;
+    font-weight: bold;
+    color: rgb(139, 0, 139);
+}
+
+.servicos{
+    display: inline-block;
+    margin-top:5%;
+
+
+}
+
+.card{
+    display:inline-block;
+    width:30%;
+    padding:20px;
+    margin:1%;
+    border: 1px solid black;
+
+}
+
+.img_logo{
+    display:flex;
+    width:100px;
+    height: 100px;
+    color: rgb(35, 92, 35);
+
+}
